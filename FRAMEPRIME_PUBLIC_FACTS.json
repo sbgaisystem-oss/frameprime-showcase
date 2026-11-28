@@ -102,7 +102,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-11-28",
+    "public_showcase_updated_date": "2026-11-29",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "OFF",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_400_MB_EXTENDED_LENGTH_PILOT_OVER_36",
@@ -165,7 +165,7 @@
     "additional_unverified_checks": [
       "actual purchases of each monthly plan"
     ],
-    "latest_check_date": "2026-11-28",
+    "latest_check_date": "2026-11-29",
     "first_creation_without_purchase": {
       "record_date": "2026-11-23",
       "result": "UPLOAD_TO_SUBTITLED_VIDEO_DELIVERY_DOWNLOAD_AND_ONE_CREDIT_SETTLEMENT_CONFIRMED",
@@ -555,10 +555,10 @@
   },
   "summary_ja": "FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の準備までを、専用画面で進められるWebサービス（AI動画制作OS）です。動画ファイルのアップロードまたは対応するX動画URLから始められます。X動画URL取り込みは2026年11月24日に復旧しました。権利・取得条件があります。",
   "current_usage_guidance": {
-    "checked_date": "2026-11-28",
+    "checked_date": "2026-11-29",
     "signup_bonus_credits": 10,
     "basis": "CURRENT_PUBLIC_UI_AND_OPERATOR_RUN_PRODUCTION_EVIDENCE",
-    "scope": "Standard-layout MP4 input up to 270 minutes and 400 MB (over 36 minutes: extended-length pilot), Original Voice, Selected Language Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes.",
+    "scope": "Standard-layout MP4 input up to 270 minutes and 400 MB (over 36 minutes: extended-length pilot), Original Voice, Selected Language Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Subsequent individual production checks include 7:32 at 1080p and 2:09:06 at 360p (Japanese selected and Korean–Japanese dual); see operator_run_benchmarks_2026_11_29. Full 270-minute and near-5GB delivery remain unverified.",
     "longer_duration_pricing_is_support_promise": false,
     "long_form_release_date": "2026-11-26",
     "video_generation_duration_guidance_seconds": 16200,
@@ -571,24 +571,19 @@
     "longform_latest_delivery_evidence": {
       "date": "2026-11-28",
       "evidence_class": "OPERATOR_RUN_PRODUCTION_CHECK",
-      "input_duration_display": "59:51",
-      "source_resolution": "1280x720",
-      "subtitle_count_each": 883,
+      "input_duration_display": "2:09:06",
+      "source_resolution": "642x360",
       "selected_language_ja": {
-        "accept_to_delivery_display": "22:07",
-        "active_processing_display": "19:13",
-        "credits": 28,
+        "accept_to_delivery_minutes_approx": 26,
+        "credits": 64,
         "delivered": true
       },
-      "dual_en_ja": {
-        "accept_to_delivery_display": "23:10",
-        "active_processing_display": "23:02",
-        "credits": 28,
+      "dual_ko_ja": {
+        "accept_to_delivery_minutes_approx": 41,
+        "credits": 64,
         "delivered": true
       },
-      "dual_longform_delivery": "VERIFIED_ENGLISH_JAPANESE_59M51S",
-      "scope": "Individual measured cases, not every pair, source or duration. The 2026-11-26 failed Dual attempt is preserved as historical evidence.",
-      "input_duration_seconds_approx": 3591
+      "scope": "Individual production cases at 360p; extended-length pilot, no general-user outcome or universal time/success guarantee. Full 270-minute and near-5GB delivery remain unverified."
     },
     "extended_length_pilot_over_seconds": 2160,
     "completed_output_max_file_size_bytes": 5000000000,
@@ -615,7 +610,132 @@
         "credits_consumed": 0
       }
     },
-    "billing_credits_at_270_minutes": 134
+    "billing_credits_at_270_minutes": 134,
+    "longform_2026_11_28_59m51_evidence": {
+      "date": "2026-11-28",
+      "evidence_class": "OPERATOR_RUN_PRODUCTION_CHECK",
+      "input_duration_display": "59:51",
+      "source_resolution": "1280x720",
+      "subtitle_count_each": 883,
+      "selected_language_ja": {
+        "accept_to_delivery_display": "22:07",
+        "active_processing_display": "19:13",
+        "credits": 28,
+        "delivered": true
+      },
+      "dual_en_ja": {
+        "accept_to_delivery_display": "23:10",
+        "active_processing_display": "23:02",
+        "credits": 28,
+        "delivered": true
+      },
+      "dual_longform_delivery": "VERIFIED_ENGLISH_JAPANESE_59M51S",
+      "scope": "Individual measured cases, not every pair, source or duration. The 2026-11-26 failed Dual attempt is preserved as historical evidence.",
+      "input_duration_seconds_approx": 3591
+    },
+    "operator_run_benchmarks_2026_11_29": {
+      "as_of_jst": "2026-11-29",
+      "product_version": "v0.0.4",
+      "evidence_type": "operator_run_production_examples",
+      "time_definition": "受付から完成動画の納品まで。待機時間を含む個別計測を分単位に丸めた値。",
+      "rows": [
+        {
+          "source_duration": "7:32",
+          "resolution": "1080p (1920×1080)",
+          "selected": {
+            "language": "Japanese",
+            "approx_minutes": 8,
+            "delivered": true
+          },
+          "dual": {
+            "languages": "Korean + Japanese",
+            "approx_minutes": 6,
+            "delivered": true
+          },
+          "credits_per_successful_creation": 2,
+          "delivery_date_jst": "2026-11-29"
+        },
+        {
+          "source_duration": "8:57",
+          "resolution": "1080p (1920×1080)",
+          "selected": {
+            "language": "Japanese",
+            "approx_minutes": 7,
+            "delivered": true
+          },
+          "dual": {
+            "languages": "Korean + Japanese",
+            "delivered": false,
+            "scope": "Prior attempt did not deliver; same-source retry after correction not yet verified."
+          },
+          "credits_per_successful_creation": 4,
+          "delivery_date_jst": "2026-11-29"
+        },
+        {
+          "source_duration": "33:24",
+          "resolution": "720p (1280×720)",
+          "selected": {
+            "language": "Japanese",
+            "approx_minutes": 18,
+            "delivered": true
+          },
+          "dual": {
+            "languages": "Korean + Japanese",
+            "approx_minutes": 12,
+            "delivered": true
+          },
+          "credits_per_successful_creation": 16,
+          "delivery_date_jst": "2026-11-29"
+        },
+        {
+          "source_duration": "59:51",
+          "resolution": "720p (1280×720)",
+          "selected": {
+            "language": "Japanese",
+            "approx_minutes": 22,
+            "delivered": true
+          },
+          "dual": {
+            "languages": "English + Japanese",
+            "approx_minutes": 23,
+            "delivered": true
+          },
+          "credits_per_successful_creation": 28,
+          "delivery_date_jst": "2026-11-28"
+        },
+        {
+          "source_duration": "2:09:06",
+          "resolution": "360p (642×360)",
+          "selected": {
+            "language": "Japanese",
+            "approx_minutes": 26,
+            "delivered": true
+          },
+          "dual": {
+            "languages": "Korean + Japanese",
+            "approx_minutes": 41,
+            "delivered": true
+          },
+          "credits_per_successful_creation": 64,
+          "delivery_date_jst": "2026-11-28"
+        }
+      ],
+      "original_voice_historical": {
+        "source_duration": "33:24",
+        "resolution": "720p",
+        "approx_minutes": 14,
+        "credits_per_successful_creation": 16,
+        "date": "2026-11-26"
+      },
+      "boundary": {
+        "full_270_minute_delivery_verified": false,
+        "near_5gb_delivery_verified": false,
+        "extended_length_pilot_over_minutes": 36,
+        "independent_third_party_review": false,
+        "aggregate_success_rate_published": false
+      },
+      "scope": "Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; an older 8:57 Dual failure remains unverified after correction. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
+    }
   },
   "supplemental_semantic_analysis": {
     "name": "Optional Gemini-based content analysis",
@@ -692,7 +812,7 @@
     "editing_media_access_renewal": "DEPLOYED_ISOLATED_TESTED_LIVE_ELAPSED_TEST_OPEN",
     "dark_mode_pricing_legal_ui": "DEPLOYED_OWNER_VISUAL_ACCEPTANCE",
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
-    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates."
+    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits."
   },
   "public_canonical": {
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
