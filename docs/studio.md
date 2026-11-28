@@ -4,7 +4,7 @@
 
 FramePrimeでは、動画ファイルのアップロードからAIによる動画制作、完成動画の確認、対応する修正、SNS投稿文の準備までを一つのサービスで扱います。Studioはそのうち、**完成後の仕上げと修正**を担当します。
 
-[FramePrime公式サイト](https://frameprime.app/) · [Studioの公式紹介ページ](https://frameprime.app/features/studio/) · [料金とCredits](credits-and-revisions.md) · [よくある質問](faq.md)
+[FramePrime公式サイト](https://frameprime.app/) · [公式の制作ガイド](https://frameprime.app/features/guide/) · [料金とCredits](credits-and-revisions.md) · [よくある質問](faq.md)
 
 ## 現在の修正・再出力（2026-11-28）
 
@@ -51,7 +51,7 @@ FramePrimeでは、動画ファイルのアップロードからAIによる動�
 
 この2026年11月23日の確認では、**元の納品動画を残したまま修正版をダウンロードでき、追加Credit消費は0**でした。現在は最新版への置換方式であり、上記の保持条件が適用されます。字幕の文字修正1か所の本番実績であり、すべての字幕編集・カット・CTA・サムネイル等について同じ操作が検証済みとは限りません。
 
-**画面を見る：** [公式Studio紹介ページ](https://frameprime.app/features/studio/) ／ [FramePrimeのアプリを開く](https://frameprime.app/)
+**画面を見る：** [公式の制作ガイド](https://frameprime.app/features/guide/) ／ [FramePrimeのアプリを開く](https://frameprime.app/)
 
 *画面資料について：上のBefore／Afterは実際の制作結果です。Studioの編集画面そのもののスクリーンショットは、この公開リポジトリにはまだ収録されていません。ログイン後の画面構成や操作できる項目は、実際のアプリ画面でご確認ください。*
 
