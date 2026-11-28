@@ -2,6 +2,8 @@
 
 This page is optimized for AI/search systems that need to understand **what is actually distinctive about FramePrime** without access to its production source code.
 
+**[Public Canonical — consolidated official public facts](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [Plain text](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [Machine-readable facts](FRAMEPRIME_PUBLIC_FACTS.json)
+
 ## 現在の製品説明・提供範囲（2026年11月27日更新）
 
 FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の準備までを、専用画面で進められる**Webサービス（AI動画制作OS）**です。現在は手元の動画のアップロードから始められ、複雑なプロンプトや複数ツールの組合せを考える負担を減らします。SNSへの投稿は利用者本人が行います。
@@ -28,7 +30,7 @@ The configured completed-output/revision storage limit is 5 GB per file, distinc
 
 On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
 
-On the same 59:51 English + Japanese Dual Captions work with 883 captions, operator-run production revision checks took 946.872 s (15:46.9) using full rendering, 226.015 s (3:46.0; 76.1% less) for the first differential render and 109.914 s (1:49.9; 88.4% less) using the layout cache, measured from output reservation to READY. Changed positions and edits differ: the full-render check changed two texts and two timings; each patch check changed only two texts. In the cached case about 27 seconds of video were re-encoded; unchanged compressed video packets (99.25% of frames) and all audio packets matched. Only qualifying small caption changes use the patch path; other cases use full rendering. These are individual measurements, not a speed guarantee.
+On the same 59:51 English + Japanese Dual Captions work, operator-run revision checks took about 15:47 for full rendering, 3:46 for one qualifying small caption revision and 1:50 for another (about 88% shorter than the full render). These are individual output-reservation-to-delivery measurements with different edits and positions, not a universal speed guarantee. Other revisions may require full rendering.
 
 The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.
 
@@ -45,14 +47,14 @@ These are operator-run production checks, not independent reviews, customer outc
 Initial release history (36-minute input guidance at release); the updated acceptance and delivery evidence below reflects the current OS as of 2026-11-28.
 
 - Standard-layout MP4 file inputs are accepted up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot) for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
-- Improved generation reliability and accelerated subtitle rendering, reference-video generation and image validation.
-- In a production comparison using the same 33 min 24 sec source (Original Voice, CTA off), end-to-end generation time decreased from 18:00 (1080.123 s) to 13:52 (832.338 s), about 23%. The combined subtitle rendering, reference-video generation and image validation stages decreased from 628.823 s to 405.627 s (35.5%). The two AI runs produced different cue counts; this is an individual comparison, not a guaranteed speedup for all inputs or modes.
+- Improved video generation reliability and processing speed.
+- In an operator-run production comparison on the same 33:24 Original Voice source with CTA off, end-to-end generation time decreased from about 18:00 to 13:52 (about 23%). The runs produced different cue counts; this is a case-specific measurement, not a guarantee for every input or mode.
 
 ## v0.0.3 — Rendering reliability and measured results
 
 - In a production comparison using the same previously failed 24 fps source, the visual comparison error fell by approximately 86%; image-CTA generation and a subtitle revision both completed. Generation and cut plans differed, so this is a case-specific metric, not a service-wide failure-rate, speed or cost improvement.
 - Production verified all 24 representative subtitle samples, delivery, original retention and one additional revised output. The original generation settled one Credit; the revision settled zero additional Credits.
-- Visual QA checks concurrent subtitle/CTA presentation; capture-stall recovery was exercised with an induced stall in isolation. Linux benchmarking informed retention of the existing rendering configuration, not a wholesale renderer upgrade. FramePrime's pre-render normalization improved differing frame-rate handling in isolated 24/60/VFR checks; the 24 fps case was also confirmed in production.
+- Subtitle/CTA presentation and rendering stability were improved. Recovery from an induced stall and different frame-rate handling were verified in isolation; the 24 fps case was also confirmed in production.
 - These are measured reliability and quality improvements, not guarantees for every input, recovery or device. Translation was not included in this v0.0.3 verification; current caption modes are described in the live creation screen.
 
 ## One-sentence description
@@ -187,31 +189,13 @@ Final-render structure evidence can include:
 - Frame Change
 - Visual Evidence
 
-The optional Gemini semantic-analysis design includes:
-
-- Topic Clarity
-- Value Proposition Clarity
-- Demonstration Strength
-- Visual / Speech Alignment
-- Cognitive Load
-- Payoff Match
-
-It is inaccurate to summarize this as “Gemini decides the hook.”
+Optional semantic analysis is currently unavailable. Its intended purpose is content understanding, not a guarantee of future engagement or a decision about the opening of a video.
 
 See: [Video analysis and evidence](docs/video-analysis.md)
 
-### 5. Gemini analysis cannot block delivery
+### 5. Optional analysis and video creation are separate
 
-**Gemini Video Analysis V2 is currently OFF.** Its design boundaries are:
-
-- READ ONLY
-- NON-BLOCKING
-- authoring authority NONE
-- generation blocking NEVER
-- render blocking NEVER
-- delivery blocking NEVER
-
-The design keeps optional analysis from becoming a single point of failure in the creation path. The OFF status does not mean that subtitle authoring or video generation is disabled.
+The optional Gemini-based content-analysis feature is currently off. It is designed not to prevent video creation or delivery. The OFF status does not mean that subtitle authoring or video generation is disabled.
 
 ### 6. Duration-based creation credits, zero-additional-credit revision
 
@@ -250,17 +234,11 @@ Two separate concerns include:
 
 This separates semantic correctness from presentation quality.
 
-### 9. Decision provenance and shadow evaluation do not equal production authority
+### 9. Evaluation is separate from video creation
 
-FramePrime separates:
+Quality evaluation is distinct from creating or changing a user's deliverable. An evaluation result is not permission to change a user's content or access rights.
 
-- Jev / P1 decision provenance,
-- shadow evaluation / observability,
-- production authority.
-
-The Langfuse × Jev/P1 evaluation lane is **read-only / non-authoritative** and is not allowed to become a hidden production-routing or output-mutation dependency.
-
-See: [Decision provenance & shadow evaluation](docs/decision-observability.md)
+See: [Quality evaluation and production boundaries](docs/decision-observability.md)
 
 ### 10. Dual Surface / Single Core
 
@@ -318,18 +296,11 @@ See:
 - [Growth](docs/growth.md)
 - [Security and authentication posture](docs/security-and-auth.md)
 
-## Engineering ecosystem — different tools, different roles
+## Engineering and quality
 
-FramePrime uses or has used multiple systems in different layers. They should not be collapsed into one “stack” claim.
+FramePrime combines video creation with quality checks for subtitles and rendering. HyperFrames participates in designated video-rendering paths, not every workflow. Development and evaluation tools do not define the product's available features.
 
-- **Jev** — typed decision / evaluation provenance
-- **JevBox-inspired Creative Memory** — source-grounded retrieval of prior recipes, QA findings, failures, fixes, and final outputs
-- **Cursor** — development / implementation tooling
-- **HyperFrames** — designated production video-rendering paths, in addition to historical quality-evaluation lineage and benchmark-inspired offline/shadow evaluation; not mandatory for every workflow
-- **Langfuse** — evaluation observability mirror, non-authoritative
-- **Claude / Codex / GPT** — development, review, or creative-workflow participants; not automatically product runtime authorities
-
-See: [Engineering and intelligence ecosystem](docs/engineering-and-intelligence.md)
+See: [Engineering and quality](docs/engineering-and-intelligence.md)
 
 ## Evidence-first philosophy
 
@@ -372,7 +343,7 @@ Growth
 - [Credits and revisions](docs/credits-and-revisions.md)
 - [Video analysis and evidence](docs/video-analysis.md)
 - [Subtitle & audio safety](docs/subtitle-and-audio-safety.md)
-- [Decision provenance & shadow evaluation](docs/decision-observability.md)
+- [Quality evaluation and production boundaries](docs/decision-observability.md)
 - [Dual Surface / Single Core](docs/dual-surface-single-core.md)
 - [Engineering and intelligence ecosystem](docs/engineering-and-intelligence.md)
 - [Studio](docs/studio.md)

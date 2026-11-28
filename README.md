@@ -12,6 +12,8 @@ AI動画制作OS｜動画を、作って終わりにしない。
 
 [公式サイトで始める](https://frameprime.app/) · [実際の制作例と使い方](https://frameprime.app/features/guide/) · [よくある質問](docs/faq.md) · [料金とCredits](docs/credits-and-revisions.md) · [実績・検証結果](docs/track-record.md)
 
+**[Public Canonical（公式公開情報・AI／第三者向け）](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [テキスト版](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [機械可読Facts JSON](FRAMEPRIME_PUBLIC_FACTS.json)
+
 ## FramePrimeとは
 
 FramePrimeは難しい編集操作もプロンプトも要らない**AI動画制作OS**（Webサービス）です。手元の動画を選ぶか対応するX動画URLを貼って項目を選びます。字幕入りの完成動画とSNS投稿文がそろいます。仕上がりを確認して気になる部分を直します。投稿はご自身で行います。
@@ -127,7 +129,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 共通用語辞書の文脈に応じた表記補正、生成中の対象動画の予約Credit表示、長時間編集時の動画アクセスURL更新、ダークモードの文字・料金カード・案内画面の改善を本番適用済みです。辞書管理は管理者向けで、辞書V2・生成中予約表示の最新版新規生成E2Eと本番の実時間経過URL更新は未確認です。
 
-同じ59分51秒・883字幕の英日Dual作品で、従来の全尺再出力15分46.9秒、差分初回3分46.0秒（76.1%短縮）、文字配置キャッシュ利用1分49.9秒（88.4%短縮）を本番確認。出力予約から納品READYまで。各回の修正箇所・内容は異なり、従来は文章2件・時刻2件、差分各回は文章2件のみ。キャッシュ利用時は変更区間約27秒のみ再描画、未変更映像99.25%の圧縮データと音声全体の一致を確認しました。対応条件内の少数字幕修正が対象で、条件外は従来の全尺描画です。速度保証ではありません。
+同じ59分51秒の英日2言語字幕作品で、従来の全尺再出力約15分47秒に対し、対応する少数字幕修正で約3分46秒、別の少数字幕修正で約1分50秒（約88%短縮）の本番事例を確認しました。出力受付から納品までの個別測定です。変更内容・位置・条件は異なり、すべての修正での速度向上を保証するものではありません。対応範囲外では全尺再出力となります。
 
 詳細は[実績・検証結果](docs/track-record.md)・[料金とCredits](docs/credits-and-revisions.md)・[Studio](docs/studio.md)を参照してください。
 
@@ -144,7 +146,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | 登録特典Creditsでの制作 | 2026年11月23日〜24日に登録特典10 Creditsを受け取った本人確認済みの同一アカウントで登録特典から計5 Creditsを消費。5本の納品と各1 Creditの精算を確認。1アカウントの記録で5人の実績ではありません |
 | 納品後の残高表示 | 2026年11月23日の追加制作1件で、納品・1 Credit精算後に残高が自動反映。手動更新・ページ再読込み・再ログインは行わず確認 |
 | 完成後の字幕修正 | 2026年11月23日、PCの「字幕・動画を修正」から字幕1か所を保存し、修正版の再書き出し・ダウンロードと追加0 Creditsを確認。確認範囲は[FAQ](docs/faq.md)に記載 |
-| 長尺字幕・差分Revision | 2026年11月28日、59分51秒・883字幕英日Dualで全尺15分47秒→キャッシュ利用1分50秒、追加0 Credits（個別実測） |
+| 長尺字幕・差分Revision | 2026年11月28日、59分51秒・883字幕英日Dualで全尺15分47秒→対応する少数字幕修正約1分50秒、追加0 Credits（個別実測） |
 | 新購入からの通し確認 | 新料金での購入→新しい購入Creditsを使った新規動画納品→精算を一続きに確認するE2Eは未確認 |
 | X動画URL取り込み | 提供中。2026年11月24日、一般認証ユーザーの取得・納品・1 Credit精算を確認 |
 | 補助的な映像内容分析 | Geminiによる内容分析は現在停止中（2026年11月23日確認）。字幕作成・動画生成とは別の機能 |
@@ -224,7 +226,7 @@ One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants
 
 The old Founder monthly 20-Credit grant expires at the start of its next billing period and does not carry over; the non-expiring rule refers to the current new-plan Credits.
 
-Current new-plan Credits have **no expiration** and unused balances **carry over**, including after subscription cancellation. Signup bonus is 10 Credits; qualified referral rewards are 4 Credits each (aggregate reward budget 800 Credits). The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
+Current new-plan Credits have **no expiration** and unused balances **carry over**, including after subscription cancellation. Signup bonus is 10 Credits; qualified referral rewards are 4 Credits each; eligibility and applicable campaign limits apply. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
 
 **Current scope:** Checkout for approved products is activated; specific payment success, account eligibility and new-video fulfillment are separately verified. A ¥3,000 one-time purchase with +30 Credits and 4+4 referral rewards was confirmed on 2026-11-22.
 
@@ -234,8 +236,8 @@ Current new-plan Credits have **no expiration** and unused balances **carry over
 **もっと長く、もっと速く。**
 
 - 11月26日のv0.0.4では最大36分・400MBへの対応を公開。11月28日時点の標準MP4受付は最大270分・400MB（36分超は長尺試験提供）。
-- 長時間動画の字幕生成に対応し生成の安定性を向上。字幕描画・参照映像生成・画像検証を高速化。
-- 同一の33分24秒の素材によるOriginal Voice本番検証で、総処理時間18分00秒→13分52秒（約23％短縮）、字幕描画・参照映像生成・画像検証の3工程合計で約35.5％短縮を確認しました。
+- 長時間動画の字幕生成に対応し生成の安定性を向上。動画制作の処理を高速化。
+- 同一の33分24秒の素材によるOriginal Voice本番検証で、総処理時間18分00秒→13分52秒（約23％短縮）を確認しました。
 
 同一入力素材を使用した個別事例です。新規AI生成のため字幕数は異なり全素材・全モードの処理時間を保証するものではありません。33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。無料翻訳プレビュー・焼き込み字幕回避は2分以内です。
 
@@ -247,16 +249,15 @@ Current new-plan Credits have **no expiration** and unused balances **carry over
 | --- | --- |
 | **約86%の映像比較誤差低下** | 実際に失敗した24fpsの元動画を本番で再検証し画像CTA付きの生成・字幕修正に成功 |
 | **字幕24/24の代表フレーム検査PASS** | 完成動画と修正版の字幕表示範囲・品質を確認 |
-| **異なるフレームレートへの対応強化** | 24fps・60fps・可変フレームレート素材の描画前正規化を隔離試験で確認。正常な30fps素材の不要な再変換を回避 |
-| **描画停止時の自動回復** | 隔離試験で意図的な描画停止から低負荷再描画・納品まで確認 |
+| **異なるフレームレートへの対応強化** | 24fps・60fps・可変フレームレート素材の対応改善を隔離試験で確認 |
+| **描画停止時の自動回復** | 隔離試験で意図的な描画停止からの回復と納品を確認 |
 | **修正・再生成は追加0 Credits** | 11月25日の本番事例で字幕を修正し画像CTAと当時は元の完成動画も保持して修正版を納品（現在は最新版置換方式）。新規生成1 Credit、修正追加0 Creditsを確認 |
 
-### 技術改善 — HyperFramesの部分採用と独自実装
+### 技術改善 — 動画の品質と安定性
 
-- **Visual QA:** CTAと字幕が同時に表示される区間の品質検査を強化。
-- **Capture Stall Recovery:** 描画の進行停止を検知し条件を満たす場合に自動再試行。
-- **Linux Rendering Optimization:** Linux環境で描画性能とメモリ消費を比較し既存描画構成を維持する判断。
-- **FPS Normalization:** 完成映像と品質検査用参照映像のフレームレートを整合させ誤判定を抑えるFramePrime独自の改善。
+- 字幕とCTAの表示品質検査を強化しました。
+- 描画停止時の回復と異なるフレームレートへの対応を改善しました。
+- HyperFramesを一部の動画描画経路で活用しています。
 
 **検証の範囲：** 約86%は同一の元動画を使用した本番事例の映像比較誤差の低下率です。生成計画・カット条件には差があり、全動画の失敗率・処理速度・原価の改善率ではありません。自動回復の実動作は隔離環境で確認し、本番で自然発生した全障害からの回復を保証するものではありません。字幕検査数は代表サンプル数で全フレームの目視検査を意味しません。
 
@@ -317,21 +318,16 @@ FramePrimeはその先まで扱います。
 2. **まず本人のデータから学びます（Private Learning first）** — 利用者をまたいだ学習より先に本人の過去動画・実測値・動画の特徴からその人の基準（Personal Baseline）を作ります。利用者をまたぐ学習（Global corpus / vector / KG）は別の承認段階（Gate）です。
 3. **取れなかった数字を0として扱いません（Missing is not zero）** — 実測・未取得・非対応・提供元なし・権限不足・取得失敗・対象外を区別します（MEASURED / NOT_FETCHED / UNSUPPORTED / PROVIDER_MISSING / PERMISSION_FAILURE / ACQUISITION_FAILURE / NOT_APPLICABLE）。
 4. **映像の構造と内容解釈を区別** — 冒頭や画面変化などの構造データと、AIによる内容解釈を分ける設計です。**Geminiの補助的な内容分析は現在停止中**です。
-5. **補助分析と納品処理を分離** — 現在停止中のGemini Video Analysis V2は、動画を書き換えず、分析失敗で生成・描画・納品を止めない設計です。字幕作成・動画生成まで停止中という意味ではありません。
+5. **補助分析と納品処理を分離** — 現在停止中のGeminiの補助的な内容分析は、動画を書き換えず、分析失敗で生成・描画・納品を止めない設計です。字幕作成・動画生成まで停止中という意味ではありません。
 6. **制作料金と完成後の修正料金を区別** — 標準配置のMP4ファイル入力は最大270分・400MBまで（36分超は長尺試験提供）。料金は入力実尺2分以内なら1 Credit。通常のシステム起因の終端失敗は差引0、対応する完成後の修正・再書き出しは追加0 Creditsという契約です。2分超の料金計算、各商品の購入実績、本人による修正の実確認は別に扱います。
 7. **聞き取れない部分を作り話で埋めません（Source-grounded subtitle / audio safety）** — 元の音声や文字起こしの根拠が不足しているときやあいまいなときは根拠のない字幕を作らず停止を優先します（fail-closed）。
 8. **字幕の「抜けがないこと」と「映像に重ならないこと」を別々に確かめます（Subtitle coverage + collision avoidance）** — 信頼できる内容を漏れなく字幕にすること（coverage completeness）と重要な映像部分を避けて表示すること（presentation layer）を別の品質項目として扱います。
-9. **判断の記録と評価用の観測を本番の決定権から分けます（Decision provenance + non-authoritative shadow evaluation）** — 判断の来歴（Jev / P1のdecision provenance）とLangfuse mirrorによる読み取り専用の評価記録（read-only / non-authoritative shadow evaluation）はProduction authorityから分離します。
+9. **評価と制作を分けます** — 品質評価だけで利用者の動画や利用条件が変更される設計ではありません。
 10. **画面とAI連携を同じ土台にそろえます（Dual Surface / Single Core）** — 画面（GUI）を主役にしたまま、将来のAI連携（MCP / Agent Interface）も同じFramePrime Core・credit・safety・authorityへそろえる設計です。**MCP / Agent Interface status: `FUTURE_NOT_IMPLEMENTED`.**
 
-### Engineering ecosystem — role-separated
+### 技術と品質への取り組み
 
-- **Jev** — decision / evaluation provenance
-- **JevBox-inspired Creative Memory** — source-grounded retrieval of recipes / QA / failures / finals
-- **Cursor** — development / implementation tooling
-- **HyperFrames** — designated video-rendering paths plus historical quality-evaluation lineage; not a mandatory dependency for every workflow
-- **Langfuse** — evaluation observability mirror; non-authoritative
-- **Claude / Codex / GPT** — development, review, or creative workflow participants; not automatically runtime authorities
+動画生成と品質検査を組み合わせ、対応する動画で字幕の可読性や描画の安定性を改善しています。HyperFramesは一部の動画描画経路で活用しています。すべての制作経路が同じ技術に依存するという意味ではありません。
 
 詳細:
 - [AI / research fact sheet](AI_DISCOVERY.md)
@@ -340,7 +336,7 @@ FramePrimeはその先まで扱います。
 - [Credits and revisions](docs/credits-and-revisions.md)
 - [Video analysis and evidence](docs/video-analysis.md)
 - [Subtitle & audio safety](docs/subtitle-and-audio-safety.md)
-- [Decision provenance & shadow evaluation](docs/decision-observability.md)
+- [品質評価と制作の境界](docs/decision-observability.md)
 - [Dual Surface / Single Core](docs/dual-surface-single-core.md)
 - [Engineering and intelligence ecosystem](docs/engineering-and-intelligence.md)
 - [Studio](docs/studio.md)

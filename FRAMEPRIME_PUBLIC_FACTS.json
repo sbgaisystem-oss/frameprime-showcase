@@ -127,20 +127,12 @@
       "verified_mode": "ORIGINAL_VOICE",
       "cta_enabled": false,
       "source_resolution": "1280x720",
-      "before_total_seconds": 1080.123,
-      "after_total_seconds": 832.338,
+      "before_total_seconds": 1080,
+      "after_total_seconds": 832,
       "total_reduction_percent_approx": 23,
-      "before_three_stages_seconds": 628.823,
-      "after_three_stages_seconds": 405.627,
-      "three_stage_reduction_percent": 35.5,
-      "stages": [
-        "subtitle_rendering",
-        "reference_video_generation",
-        "image_validation"
-      ],
       "delivered": true,
       "credits_settled": 16,
-      "comparison_limitation": "In a production comparison using the same 33 min 24 sec source (Original Voice, CTA off), end-to-end generation time decreased from 18:00 (1080.123 s) to 13:52 (832.338 s), about 23%. The combined subtitle rendering, reference-video generation and image validation stages decreased from 628.823 s to 405.627 s (35.5%). The two AI runs produced different cue counts; this is an individual comparison, not a guaranteed speedup for all inputs or modes.",
+      "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
     "current_os_facts_date": "2026-11-28"
@@ -271,21 +263,18 @@
     "longform_revision_2026_11_28": {
       "source_duration_display": "59:51",
       "caption_mode": "DUAL_EN_JA",
-      "cue_count": 883,
-      "full_render_output_reservation_to_ready_seconds": 946.871806,
-      "first_differential_seconds": 226.01493,
-      "cached_differential_seconds": 109.913943,
-      "cached_reduction_percent": 88.3918876553813,
-      "cached_reencoded_seconds": 26.966666666666665,
-      "cached_reused_video_frame_percent": 99.24914612414612,
-      "unchanged_video_packets_match": true,
-      "audio_packets_match": true,
+      "full_render_seconds_approx": 947,
+      "supported_revision_examples_seconds_approx": [
+        226,
+        110
+      ],
+      "best_case_reduction_percent_approx": 88,
       "additional_credits_each": 0,
       "source_retained": true,
       "previous_completed_output_retired_after_ready": true,
       "measurement_scope": "OUTPUT_RESERVATION_TO_READY",
-      "comparison_limitation": "Same work; changed positions/content differ. Full render changed two texts and two timings; each differential check changed only two texts. Individual operator-run production checks, not a universal guarantee.",
-      "scope": "Qualifying small selected/dual caption changes only; other cases use full render."
+      "comparison_limitation": "Same work; different edits and positions. Individual operator-run checks, not a universal guarantee.",
+      "scope": "Qualifying small caption changes; other cases may require full rendering."
     },
     "selected_longform_acceleration_2026_11_28": {
       "input_duration_display": "59:51",
@@ -324,8 +313,8 @@
     },
     {
       "id": "gemini_non_blocking",
-      "title": "Gemini cannot block delivery",
-      "claim": "Gemini Video Analysis V2 is currently OFF in production. Its design is read-only and non-blocking, with no authoring authority. This optional analysis is separate from subtitle authoring and video generation.",
+      "title": "Optional analysis and video creation are separate",
+      "claim": "The optional Gemini-based content analysis is currently off and designed not to prevent video creation or delivery.",
       "availability": "DESIGN_BOUNDARY_CURRENTLY_OFF"
     },
     {
@@ -349,9 +338,9 @@
     },
     {
       "id": "decision_shadow_separation",
-      "title": "Decision provenance and shadow evaluation are separated from production authority",
-      "claim": "Jev/P1 decision provenance and Langfuse-based shadow evaluation are role-separated; the Langfuse mirror is read-only and non-authoritative.",
-      "availability": "evaluation_and_observability_contract"
+      "title": "Quality evaluation is separate from video creation",
+      "claim": "Quality evaluation is distinct from creating or changing a user deliverable; evaluation alone is not permission to change content or access rights.",
+      "availability": "public_quality_principle"
     },
     {
       "id": "dual_surface_single_core",
@@ -362,12 +351,7 @@
     }
   ],
   "semantic_analysis_signals": [
-    "Topic Clarity",
-    "Value Proposition Clarity",
-    "Demonstration Strength",
-    "Visual / Speech Alignment",
-    "Cognitive Load",
-    "Payoff Match"
+    "Optional content understanding (currently unavailable)"
   ],
   "final_render_structure_evidence": [
     "3s Hook",
@@ -387,29 +371,9 @@
   ],
   "engineering_ecosystem": [
     {
-      "name": "Jev",
-      "role": "typed decision/evaluation provenance in designated decision and safety workflows",
-      "runtime_relation": "decision/evaluation role; not video authoring authority"
-    },
-    {
-      "name": "JevBox",
-      "role": "JevBox-inspired source-grounded Creative Memory / retrieval pattern for recipes, QA, failures, fixes, and final outputs",
-      "runtime_relation": "surrounding creative retrieval workflow; not product authority"
-    },
-    {
-      "name": "Cursor",
-      "role": "development and implementation workflow tooling",
-      "runtime_relation": "development tooling; not the deployed FramePrime runtime"
-    },
-    {
       "name": "HyperFrames",
-      "role": "designated rendering paths and benchmark-informed evaluation; targeted visual QA and capture-stall recovery improvements",
-      "runtime_relation": "used by designated rendering paths; not a claim of mandatory dependency for all workflows"
-    },
-    {
-      "name": "Langfuse",
-      "role": "read-only non-authoritative evaluation observability mirror",
-      "runtime_relation": "shadow evaluation; no production-routing or output-mutation authority"
+      "role": "Used in designated video-rendering paths and public quality improvements",
+      "runtime_relation": "Not required for every workflow"
     }
   ],
   "future_architecture": {
@@ -576,7 +540,6 @@
     "integer_credit_unit": "Customer-facing and internal denominations are identical whole Credits; prior fractional proposal superseded",
     "signup_bonus_credits": 10,
     "referral_reward_each_credits": 4,
-    "referral_budget_credits": 800,
     "revision_verification": "SHORT_AND_59M51S_DUAL_OPERATOR_PRODUCTION_REVISION_ZERO_ADDITIONAL_CREDITS_CONFIRMED",
     "social_text_current_availability": "VIDEO_GENERATION_ATTACHED_ONLY",
     "standalone_post_text_creation": "NOT_PUBLICLY_OFFERED_PENDING_QUALITY_REDESIGN",
@@ -655,13 +618,13 @@
     "billing_credits_at_270_minutes": 134
   },
   "supplemental_semantic_analysis": {
-    "name": "Gemini Video Analysis V2",
+    "name": "Optional Gemini-based content analysis",
     "production_status": "OFF",
     "checked_date": "2026-11-23",
     "evidence": "PRODUCTION_CONFIGURATION_READBACK",
     "live_analysis_call_executed_for_this_check": false,
     "boundary": "Optional supplemental content analysis; separate from subtitle authoring and video generation. Its OFF state does not imply those paths are OFF.",
-    "design": "read-only, non-blocking, no authoring authority; does not block generation, render or delivery"
+    "design": "Designed to remain separate from video creation and delivery."
   },
   "semantic_analysis_signals_availability": "DESIGN_SCOPE_CURRENTLY_OFF",
   "public_creation_guide": {
@@ -730,5 +693,11 @@
     "dark_mode_pricing_legal_ui": "DEPLOYED_OWNER_VISUAL_ACCEPTANCE",
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
     "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates."
+  },
+  "public_canonical": {
+    "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
+    "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
+    "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
+    "product_version": "v0.0.4"
   }
 }

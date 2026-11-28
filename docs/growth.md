@@ -87,13 +87,7 @@ Growthの学習方向は **private-first** です。
 
 本人の過去動画、本人の実測KPI、本人の構造EvidenceからPersonal Baselineを作り、Evidence-linkedな比較へつなげます。
 
-Current guardrail:
-
-- 10本未満: 個人パターンを断定しない
-- 10–29本: descriptive median / rangeまで
-- 30本以上: sample sizeとlimitationを明示したexploratory relationship analysisを許可
-
-これは統計的因果保証ではありません。
+個人の観測データが十分にそろっている場合に、記述的な比較や探索的な関係性を示します。少ない事例でパターンを断定せず、件数と限界を踏まえて説明します。統計的因果や将来の成果を保証するものではありません。
 
 詳細 → [Evidence-first & Private Learning](evidence-and-private-learning.md)
 

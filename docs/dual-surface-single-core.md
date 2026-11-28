@@ -6,48 +6,19 @@ FramePrime's current architecture direction is **Dual Surface / Single Core**.
 
 The GUI remains a first-class product for users who do not use external agent environments.
 
-Users can work through FramePrime without needing MCP, Claude, Codex, Cursor, or another agent host.
+Users can work through FramePrime without an external agent host or MCP connection.
 
 ## Surface B — Future Agent Interface
 
-A future agent-facing surface is planned for users who already operate through MCP-capable hosts such as Claude, Codex, Cursor, or other agent environments.
+A future agent-facing surface is planned for users who work through external agent environments.
 
 **MCP / Agent Interface status: `FUTURE_NOT_IMPLEMENTED`.**
 
 The architectural direction is that an agent should invoke stable FramePrime capabilities rather than remote-control the website or bypass business rules.
 
-## Same Core
+## Shared product rules
 
-Both surfaces are intended to terminate in the same FramePrime capability core.
-
-Shared invariants include:
-
-- same capability contracts,
-- same authoritative project state,
-- same credit semantics,
-- same safety / validation rules,
-- same ownership boundaries,
-- durable attributable receipts.
-
-The future agent surface is not intended to create a second, privileged FramePrime.
-
-## Human and agent shared state
-
-The design direction supports a workflow such as:
-
-```text
-AI proposes
-  ↓
-Human reviews / edits in Studio
-  ↓
-Confirmed state persists
-  ↓
-Agent reads the updated authoritative state
-  ↓
-Agent performs the next authorized action
-```
-
-Silent last-write-wins is not the intended model for user-visible creative state.
+The design goal is that the future agent surface would follow the same user ownership, Credit and safety rules as the existing GUI. It is not a separate privileged product. Users retain the ability to review and revise their work.
 
 ## HyperFrames / external authoring boundary
 

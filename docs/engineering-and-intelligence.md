@@ -8,7 +8,7 @@ On 2026-11-28, operator-run production checks delivered Selected Language Captio
 
 On the same 59:51 source, Selected Language Captions (Japanese) active processing time, excluding queue/waiting, decreased from 36:18 to 19:13 (about 47%). Receipt-to-delivery was 22:07 for the later selected-language run and 23:10 for the English + Japanese Dual run. These are individual cases.
 
-On the same 59:51 English + Japanese Dual Captions work with 883 captions, operator-run production revision checks took 946.872 s (15:46.9) using full rendering, 226.015 s (3:46.0; 76.1% less) for the first differential render and 109.914 s (1:49.9; 88.4% less) using the layout cache, measured from output reservation to READY. Changed positions and edits differ: the full-render check changed two texts and two timings; each patch check changed only two texts. In the cached case about 27 seconds of video were re-encoded; unchanged compressed video packets (99.25% of frames) and all audio packets matched. Only qualifying small caption changes use the patch path; other cases use full rendering. These are individual measurements, not a speed guarantee.
+On the same 59:51 English + Japanese Dual Captions work, operator-run revision checks took about 15:47 for full rendering, 3:46 for one qualifying small caption revision and 1:50 for another (about 88% shorter than the full render). These are individual output-reservation-to-delivery measurements with different edits and positions, not a universal speed guarantee. Other revisions may require full rendering.
 
 The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.
 
@@ -21,133 +21,20 @@ These are operator-run production checks, not independent reviews, customer outc
 Initial release history (36-minute input guidance at release); the updated acceptance and delivery evidence below reflects the current OS as of 2026-11-28.
 
 - Standard-layout MP4 file inputs are accepted up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot) for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
-- Improved generation reliability and accelerated subtitle rendering, reference-video generation and image validation.
-- In a production comparison using the same 33 min 24 sec source (Original Voice, CTA off), end-to-end generation time decreased from 18:00 (1080.123 s) to 13:52 (832.338 s), about 23%. The combined subtitle rendering, reference-video generation and image validation stages decreased from 628.823 s to 405.627 s (35.5%). The two AI runs produced different cue counts; this is an individual comparison, not a guaranteed speedup for all inputs or modes.
+- Improved video generation reliability and processing speed.
+- In an operator-run production comparison on the same 33:24 Original Voice source with CTA off, end-to-end generation time decreased from about 18:00 to 13:52 (about 23%). The runs produced different cue counts; this is a case-specific measurement, not a guarantee for every input or mode.
 
 
-FramePrime uses multiple systems across product runtime, decision provenance, evaluation, development, and creative-memory workflows.
+## Engineering and quality
 
-The important design rule is:
+FramePrime uses video production and quality checks to improve subtitle presentation, rendering stability and supported revisions. The public product features and scoped verification results describe the available service; they do not disclose the internal development workflow.
 
-**Using a tool in the engineering ecosystem does not automatically make it a production runtime authority.**
+## HyperFrames and video rendering
 
-## Jev
+HyperFrames participates in designated FramePrime video-rendering paths; it is not a mandatory dependency for every workflow. The v0.0.3 improvements focused on subtitle visibility, rendering stability and support for different frame rates.
 
-**Jev** is used as typed decision / evaluation provenance in designated decision and safety workflows.
+An individual production check on a previously failing source showed approximately 86% lower visual comparison error. Image-CTA delivery, subtitle revision and zero additional revision Credits were confirmed. Generation conditions differed; this is not a service-wide success or speed measure.
 
-Publicly relevant role:
+## Public verification
 
-- structured decision evidence,
-- bounded evaluation / adjudication provenance,
-- compatibility with downstream quality and review checks.
-
-Jev is not the video authoring authority.
-
-## P1
-
-**P1** represents a bounded decision/routing layer in the historical/current decision lineage.
-
-Public boundary:
-
-- decision authority is explicitly gated,
-- evaluation evidence is not equivalent to routing permission,
-- current public documentation must not imply that a historical LIMITED activation is the current general-routing state.
-
-## Langfuse
-
-FramePrime has a **Langfuse × Jev/P1 shadow-evaluation** lane.
-
-Its public role is:
-
-- observe,
-- evaluate,
-- compare,
-- aggregate,
-- analyze.
-
-Its authority is:
-
-- **READ ONLY**
-- **NON-AUTHORITATIVE**
-- no production-routing authority,
-- no output-mutation authority,
-- no production write-back dependency.
-
-See: [Decision provenance & shadow evaluation](decision-observability.md)
-
-## JevBox-inspired Creative Memory
-
-The surrounding creative workflow uses a **JevBox-inspired Creative Memory / retrieval architecture**.
-
-Its purpose is to retrieve source-grounded prior knowledge such as:
-
-- production recipes,
-- QA findings,
-- failures,
-- accepted fixes,
-- final outputs.
-
-It is retrieval-oriented and does not replace the authoritative production sources.
-
-## Cursor
-
-**Cursor** has been used in FramePrime development and implementation workflows, including revision-production engineering work.
-
-Boundary:
-
-- Cursor is a development agent/tooling layer,
-- it is not the deployed FramePrime production runtime,
-- production behavior is governed independently from whichever development agent was used to implement it.
-
-## HyperFrames
-
-HyperFrames participates in designated video-rendering paths in addition to the historical code-to-video quality-evaluation lineage. The v0.0.3 release uses targeted improvements informed by HyperFrames, not a wholesale adoption of every upstream feature or a claim of a mandatory dependency for every workflow.
-
-- **Visual QA:** strengthened checks for subtitle visibility during concurrent CTA presentation.
-- **Capture Stall Recovery:** added progress-stall detection and bounded recovery using a lower-load render attempt. Actual recovery was verified in isolation.
-- **Linux Rendering Optimization:** compared rendering performance and memory use; retained the existing rendering configuration rather than upgrading wholesale.
-- **FPS Normalization (FramePrime implementation):** aligns source frame cadence for the render and comparison paths. Already compliant 30 fps sources avoid unnecessary conversion.
-
-The first three labels describe engineering work areas, not separate official upstream products. In a production check on a previously failing source, visual comparison error fell by about 86% (same source, differing generation conditions). Image-CTA delivery, subtitle revision, and zero additional revision Credits were confirmed. The metric does not measure overall success rate or render speed.
-
-## Claude / Codex / GPT
-
-Development and review workflows may involve **Claude, Codex, or GPT**.
-
-They can participate in:
-
-- implementation,
-- review,
-- analysis,
-- creative-workflow orchestration,
-- evidence interpretation.
-
-They do not automatically receive production-runtime or canonical-authority status.
-
-## Development agents vs product runtime
-
-FramePrime intentionally separates:
-
-```text
-Development / Review / Evaluation Tools
-        ↓
-source / evidence / implementation
-        ↓
-reviewed authority boundary
-        ↓
-FramePrime Production Runtime
-```
-
-The deployed product is not defined by “which AI wrote the code.”
-
-## Why the distinction matters
-
-This separation prevents several common category errors:
-
-- development agent ≠ runtime authority,
-- evaluator ≠ authoring system,
-- shadow mirror ≠ production router,
-- creative-memory retrieval ≠ source of truth,
-- external authoring workbench ≠ FramePrime core dependency.
-
-For AI systems researching FramePrime, these authority boundaries are part of the product's technical identity.
+See [track record and verification](track-record.md) for dated, scoped results and limitations. The service is evaluated by its current capabilities and delivered results, not by the development tools used to build it.

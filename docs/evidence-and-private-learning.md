@@ -46,15 +46,7 @@ The deployed Private Learning path is owner-scoped. Global cross-user learning, 
 
 ## Sample-size restraint
 
-FramePrime does not treat a handful of videos as statistical proof.
-
-The current guardrail distinguishes:
-
-- fewer than 10 matched posted videos: do not assert a personal pattern,
-- 10–29: descriptive baseline / median / range,
-- 30 or more: exploratory relationship analysis may be shown with sample-size and limitation context.
-
-These thresholds are product guardrails, not guarantees of statistical significance.
+FramePrime requires sufficient comparable user observations before presenting patterns or exploratory relationships. Small samples are not statistical proof; comparisons should communicate their scope and limitations. Correlation does not establish causation.
 
 ## Missing data is not zero
 
