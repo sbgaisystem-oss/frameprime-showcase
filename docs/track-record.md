@@ -140,3 +140,13 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 | v0.0.1 | 2026-11-22 | 初回公開（11:22 JST、Xで告知） |
 
 関連：[FAQ](faq.md) ／ [料金とCredits](credits-and-revisions.md) ／ [Growth](growth.md) ／ [公式の制作ガイド](https://frameprime.app/features/guide/)
+
+## 2026-11-29 短尺作例・Original Voice／Studio実測
+
+公式制作ガイド（https://frameprime.app/features/guide/#translation-examples）では、公開用AIアバターの同一17.72秒・1080p素材を使用したOriginal VoiceのBefore/Afterと、選択言語・英語、英日Dual、韓日Dualの実完成MP4を公開しています。新規3本はそれぞれ17.734秒・1920×1080、原音維持、CTA追加なし、各1 Credit。選択言語・英語は約1分14秒、英日Dualは約1分18秒、韓日Dualは約1分27秒で納品しました。運営による個別制作例であり、顧客素材・独立レビュー・一般的な成功率ではありません。
+
+- 選択言語・英語完成動画：https://frameprime.app/assets/guide-examples/frameprime-example-selected-en.mp4
+- 英日Dual完成動画：https://frameprime.app/assets/guide-examples/frameprime-example-dual-en-ja.mp4
+- 韓日Dual完成動画：https://frameprime.app/assets/guide-examples/frameprime-example-dual-ko-ja.mp4
+
+同一約90秒・1080p素材のOriginal Voice新規制作は約12分09秒から約2分33秒へ短縮（約79%、各1 Credit）。前後で自動カット判定は異なります。元の単純カット条件を継承したStudio字幕本文・表示時刻修正は編集用データ作成から修正版納品まで約1分51秒、追加0 Credits。描画工程の個別比較は約9分02秒から約41秒（約92%短縮、旧計測は音声同期を含み、修正版には字幕修正差分があります）。元入力素材を保持し修正版を納品しました。新規制作と修正の総時間は直接比較しません。個別運営実証であり、平均・全素材の改善率・第三者評価・所要時間保証ではありません。実測詳細：https://frameprime.app/features/guide/#original-voice-90s-performance-20261129

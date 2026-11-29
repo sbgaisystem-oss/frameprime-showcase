@@ -12,7 +12,7 @@ AI動画制作OS｜動画を、作って終わりにしない。
 
 [公式サイトで始める](https://frameprime.app/) · [実際の制作例と使い方](https://frameprime.app/features/guide/) · [よくある質問](docs/faq.md) · [料金とCredits](docs/credits-and-revisions.md) · [実績・検証結果](docs/track-record.md)
 
-**[Public Canonical（公式公開情報・AI／第三者向け）](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [テキスト版](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [機械可読Facts JSON](FRAMEPRIME_PUBLIC_FACTS.json)
+**[公式Public Canonical](https://frameprime.app/public-canonical/)** · [公式テキスト版](https://frameprime.app/public-canonical.txt) · **[Public Canonical（Drive閲覧用ミラー）](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [テキスト版](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [機械可読Facts JSON](FRAMEPRIME_PUBLIC_FACTS.json)
 
 ## FramePrimeとは
 
@@ -180,6 +180,10 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | ![元動画下部の拡大](https://frameprime.app/assets/home-cards/frameprime_original_voice_before_9s_detail_v003.jpg) | ![字幕を追加した下部の拡大](https://frameprime.app/assets/home-cards/frameprime_original_voice_after_9s_detail_v003.jpg) |
 
 **実動画：** [Before（17.72秒）](https://frameprime.app/assets/home-cards/frameprime_original_voice_avatar6_before_1080p.mp4) · [After（17.73秒）](https://frameprime.app/assets/home-cards/frameprime_original_voice_avatar6_after_telop_1080.mp4) · [制作例・使い方・実測処理時間](https://frameprime.app/features/guide/)
+
+[翻訳・2言語完成作例3本](https://frameprime.app/features/guide/#translation-examples) · [90秒Original Voice・Studio実測](https://frameprime.app/features/guide/#original-voice-90s-performance-20261129)
+
+同一約90秒素材の個別運営実績：12分09秒→2分33秒（約79%短縮、各1 Credit、自動カット判定は異なる）。Studio字幕修正1分51秒・追加0 Credits。
 
 1920×1080、MP4（H.264/AAC）の実制作例。画像は実際の動画フレームから抽出しました。顧客の利用例や第三者レビューではありません。[作例の詳細](examples/sample-output.md)
 

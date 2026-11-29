@@ -736,6 +736,23 @@
         "aggregate_success_rate_published": false
       },
       "scope": "Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; the older 8:57 Dual failure was followed by successful same-source retests in both modes on 2026-11-29. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
+    },
+    "short_original_voice_and_studio_evidence_2026_11_29": {
+      "url": "https://frameprime.app/features/guide/#original-voice-90s-performance-20261129",
+      "evidence_class": "OPERATOR_RUN_PRODUCTION_EXAMPLES",
+      "source_duration_seconds_approx": 90,
+      "resolution": "1080p",
+      "creation_before_seconds": 728.757,
+      "creation_after_seconds": 152.574,
+      "credits_each": 1,
+      "creation_shorter_percent_approx": 79,
+      "automated_cut_decisions_differed": true,
+      "studio_revision_seconds": 111.205,
+      "additional_credits": 0,
+      "render_stage_before_seconds": 541.686,
+      "render_stage_after_seconds": 40.748,
+      "render_comparison_scope": "Earlier timing includes audio alignment, revised output contains caption edits; inherited simple trim. No comparison of new creation versus revision total times.",
+      "scope": "Individual measured cases; no independent customer outcomes, aggregate metrics or guarantees."
     }
   },
   "supplemental_semantic_analysis": {
@@ -758,7 +775,37 @@
       "height": 1080,
       "format": "MP4 (H.264/AAC)"
     },
-    "scope": "individual published example; no universal format or processing-time guarantee"
+    "scope": "individual published example; no universal format or processing-time guarantee",
+    "translation_examples_2026_11_29": {
+      "url": "https://frameprime.app/features/guide/#translation-examples",
+      "evidence_class": "OPERATOR_RUN_PRODUCTION_EXAMPLES_PUBLICLY_PLAYABLE",
+      "shared_source_seconds": 17.72,
+      "output_seconds": 17.734,
+      "resolution": "1920x1080",
+      "source_audio_retained": true,
+      "new_cta_added": false,
+      "outputs": [
+        {
+          "mode": "Selected English",
+          "url": "https://frameprime.app/assets/guide-examples/frameprime-example-selected-en.mp4",
+          "approx_delivery_seconds": 74,
+          "credits": 1
+        },
+        {
+          "mode": "English + Japanese Dual",
+          "url": "https://frameprime.app/assets/guide-examples/frameprime-example-dual-en-ja.mp4",
+          "approx_delivery_seconds": 78,
+          "credits": 1
+        },
+        {
+          "mode": "Korean + Japanese Dual",
+          "url": "https://frameprime.app/assets/guide-examples/frameprime-example-dual-ko-ja.mp4",
+          "approx_delivery_seconds": 87,
+          "credits": 1
+        }
+      ],
+      "scope": "Public operator-created demonstration, not independent customer outcomes or general success rate."
+    }
   },
   "positioning": {
     "added_date": "2026-11-27",
@@ -819,6 +866,8 @@
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
     "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
-    "product_version": "v0.0.4"
+    "product_version": "v0.0.4",
+    "official_html_url": "https://frameprime.app/public-canonical/",
+    "official_text_url": "https://frameprime.app/public-canonical.txt"
   }
 }

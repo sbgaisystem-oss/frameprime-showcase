@@ -2,7 +2,7 @@
 
 This page is optimized for AI/search systems that need to understand **what is actually distinctive about FramePrime** without access to its production source code.
 
-**[Public Canonical — consolidated official public facts](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [Plain text](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [Machine-readable facts](FRAMEPRIME_PUBLIC_FACTS.json)
+**[Official Public Canonical](https://frameprime.app/public-canonical/)** · [Plain text](https://frameprime.app/public-canonical.txt) · **[Public Canonical — Drive mirror](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit)** · [Plain text](https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt) · [Machine-readable facts](FRAMEPRIME_PUBLIC_FACTS.json)
 
 ## 現在の製品説明・提供範囲（2026年11月27日更新）
 
@@ -364,3 +364,9 @@ Private provider routing, internal prompts, privileged backend/database paths, c
 [公式の制作ガイド](https://frameprime.app/features/guide/)では、公開済み動画のBefore/After、実フレームの字幕部分拡大、使い方、確認済み形式と本番処理時間の個別計測例を確認できます。標準配置のMP4ファイル入力は最大270分・400MBまで（36分超は長尺試験提供）。33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。全形式や処理時間を保証するものではありません。
 
 買い切りは1,000円／10 Creditsから（税込、自動更新なし）。入力2分以内の新規制作は1 Credit、対応する修正・再書き出しは追加0 Creditsです。動画制作での外部AIへの送信・保存・提供先の公表する学習利用の扱いは[外国にある第三者への個人データの提供について](https://frameprime.app/legal/foreign-transfer)、個人情報の取り扱いは[プライバシーポリシー](https://frameprime.app/legal/privacy)を参照してください。
+
+## Published short-video examples and measured revisions (2026-11-29)
+
+Public guide examples (2026-11-29): the Original Voice before/after and three delivered operator-created videos (Selected English, English + Japanese Dual and Korean + Japanese Dual) use the same public 17.72-second 1080p Japanese-language avatar source. Each new output is 17.734 seconds, 1920 × 1080, retains source audio, adds no CTA and settles 1 Credit; individual delivery times are about 1:14, 1:18 and 1:27, respectively. These are operator examples, not customer footage, independent reviews or a general success rate. https://frameprime.app/features/guide/#translation-examples
+
+Operator-run approximately 90-second 1080p Original Voice same-input creation: about 12:09 before and 2:33 afterward (about 79% shorter, 1 Credit each; automated cut decisions differed). A Studio revision inheriting the simple trim and editing caption text and timing was delivered about 1:51 after draft creation, at 0 additional Credits. Render-stage timing was about 9:02 versus 0:41 (about 92% shorter; earlier measurement includes audio alignment and the revision contains caption edits). Source input retained; revised output delivered. Individual observations, not averages, independent customer outcomes or speed guarantees. New creation and revision total times are not directly comparable. https://frameprime.app/features/guide/#original-voice-90s-performance-20261129
