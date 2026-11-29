@@ -115,7 +115,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 **Supported X video URL intake is available to authenticated users following restoration on 2026-11-24. Video file upload remains available.**
 
-The existing implementation accepts an eligible X URL, uses the X official API and FramePrime's source-asset/video-production workflow, then takes the user through required settings, generation and output review. This is a currently available entry point. A rights-owned source reached **DELIVERED on 2026-09-29** (historical example); current production restoration was verified on 2026-11-24. This does not establish a continuous new-price purchase-to-delivery verification.
+The existing implementation accepts an eligible X URL, uses the X official API and FramePrime's source-asset/video-production workflow, then takes the user through required settings, generation and output review. This is a currently available entry point. A rights-owned source reached **DELIVERED on 2026-09-29** (historical example); current production restoration was verified on 2026-11-24. This does not establish an end-to-end run that spends Credits from a specific new paid purchase grant.
 
 Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Selected Language Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.0.4.
 
@@ -204,7 +204,7 @@ The optional Gemini-based content-analysis feature is currently off. It is desig
 
 Current public product contract:
 
-- successful new video delivery → **1 Credit for a positive input duration up to 2 minutes under the billing contract**. The live screens offer standard-layout MP4 file inputs up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot). The billing contract also defines 2 Credits for >2–8 minutes and +2 per started 4 minutes thereafter; over 32 through 36 minutes costs 16 Credits and 270 minutes costs 134 Credits; acceptance and delivery are not guaranteed for every input. Two delivered videos and 2 Credits settled in total are recorded for 2026-11-21. The continuous new-purchase-to-new-video sequence remains unverified.
+- successful new video delivery → **1 Credit for a positive input duration up to 2 minutes under the billing contract**. The live screens offer standard-layout MP4 file inputs up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot). The billing contract also defines 2 Credits for >2–8 minutes and +2 per started 4 minutes thereafter; over 32 through 36 minutes costs 16 Credits and 270 minutes costs 134 Credits; acceptance and delivery are not guaranteed for every input. Two delivered videos and 2 Credits settled in total are recorded for 2026-11-21. The continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified.
 - normal system-terminal generation failure → **net 0 user credits**
 - supported post-delivery Revision Render → **0 additional user credits under the pricing contract**; one authenticated subtitle correction on a PC was saved, re-rendered and downloaded with 0 additional Credits on 2026-11-23; this does not verify every editing control or device
 
