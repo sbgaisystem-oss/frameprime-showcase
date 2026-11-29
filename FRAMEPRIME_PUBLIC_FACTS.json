@@ -665,8 +665,9 @@
           },
           "dual": {
             "languages": "Korean + Japanese",
-            "delivered": false,
-            "scope": "Prior attempt did not deliver; same-source retry after correction not yet verified."
+            "approx_minutes": 7,
+            "delivered": true,
+            "scope": "Same-source retry delivered after correction on 2026-11-29."
           },
           "credits_per_successful_creation": 4,
           "delivery_date_jst": "2026-11-29"
@@ -734,7 +735,7 @@
         "independent_third_party_review": false,
         "aggregate_success_rate_published": false
       },
-      "scope": "Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; an older 8:57 Dual failure remains unverified after correction. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
+      "scope": "Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; the older 8:57 Dual failure was followed by successful same-source retests in both modes on 2026-11-29. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
     }
   },
   "supplemental_semantic_analysis": {
