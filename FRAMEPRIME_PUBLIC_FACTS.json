@@ -862,6 +862,29 @@
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
     "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits."
   },
+  "account_closure": {
+    "status": "ACCOUNT_CLOSURE_REQUEST_UI_AVAILABLE",
+    "request_entry": "My Page > Support",
+    "request_is_not_immediate_deletion": true,
+    "identity_verification_and_processing_required": true,
+    "voluntary_closure_unused_credits": "GENERALLY_NON_REFUNDABLE",
+    "subscription_cancellation_is_distinct": true,
+    "download_needed_files_before_closure": true,
+    "record_retention": "Required financial and legal records, external services and backups are subject to separate conditions.",
+    "operator_production_evidence": {
+      "date": "2026-11-30",
+      "scope": "Operator-controlled test accounts; administrative cleanup",
+      "confirmed": [
+        "authentication account removal",
+        "session revocation",
+        "product data and stored file removal",
+        "non-target account preservation"
+      ],
+      "customer_initiated_end_to_end_closure_verified": false,
+      "external_provider_and_backup_erasure_verified": false
+    },
+    "guide": "https://frameprime.app/features/guide/"
+  },
   "public_canonical": {
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
