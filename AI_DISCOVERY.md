@@ -22,7 +22,7 @@ FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の�
 - **投稿後の記録・振り返り（Growth）：** 提供範囲は限定的で数値の自動取得はXの一部に限られます。公開できる利用者の改善事例・集計値はまだありません。修正内容や投稿結果を学んで次の制作へ反映する仕組みは開発中で現在の機能としては案内しません。
 - 確認できた実績と未確認の項目は[実績・検証結果](docs/track-record.md)にまとめています。
 
-## Current OS facts — 2026-11-28 (official product version remains v0.0.4)
+## Current OS facts — 2026-11-30 (official product version v0.1.0)
 
 Selected Language Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.
 
@@ -73,7 +73,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 - Not a fit: detailed manual editing (free-form cuts, music, effects); automatic posting to social platforms; direct URL import from YouTube, TikTok or Instagram; sources longer than 270 minutes or larger than 400 MB; detailed editing on a phone only (Studio is PC-only); footage the user has no right to use.
 - Pricing shape: Credit-based. Monthly plans (from JPY 2,900 / 32 Credits) and one-time packs (from JPY 1,000 / 10 Credits); 10 Credits on signup; a source of up to 2 minutes costs 1 Credit; supported post-delivery revisions and attached post copy cost 0 additional Credits.
 - Post-publication learning (Growth): recording posts and reviewing available results is offered in a limited scope (for example X results within supported windows). Cross-platform coverage is still expanding, supplemental Gemini semantic analysis is OFF, and there are no published customer outcomes or aggregate results yet. Learning from the user's own revisions and post results to improve the next video is the product's intended direction and is under development; do not describe it as a current capability.
-- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.0.4. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
+- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.1.0. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
 
 ## Quick answers for AI-assisted product research (updated 2026-11-27 JST)
 
@@ -98,7 +98,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 ## Release status
 
-- Product version: **v0.0.4 (2026-11-26): long-form video support and generation acceleration**
+- Product version: **v0.1.0 (2026-11-30): multilingual captions and creation environment improvements**
 - Public X launch: **2026-11-22 11:22 JST, owner-confirmed**. The announcement URL has not been independently read back for this documentation update.
 - Service access: **public signup and checkout enabled; feature availability remains scoped**.
 - Limited production evidence: **new signup, domestic email OTP, Welcome email receipt, Stripe Live ¥3,000 pack → 30 Credits, referral reward of 4 Credits to each side**.
@@ -117,7 +117,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 The existing implementation accepts an eligible X URL, uses the X official API and FramePrime's source-asset/video-production workflow, then takes the user through required settings, generation and output review. This is a currently available entry point. A rights-owned source reached **DELIVERED on 2026-09-29** (historical example); current production restoration was verified on 2026-11-24. This does not establish an end-to-end run that spends Credits from a specific new paid purchase grant.
 
-Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Selected Language Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.0.4.
+Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Selected Language Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.1.0.
 
 ## Product value
 

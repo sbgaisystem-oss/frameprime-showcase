@@ -7,7 +7,7 @@
     "x": "https://x.com/FramePrimeOS",
     "developer_x": "https://x.com/FramePrimeDev"
   },
-  "product_version": "v0.0.4",
+  "product_version": "v0.1.0",
   "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
   "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Selected Language Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
@@ -89,7 +89,7 @@
   },
   "release_status": {
     "stage": "PUBLIC_LAUNCHED",
-    "product_version": "v0.0.4",
+    "product_version": "v0.1.0",
     "public_launch_at_jst": "2026-11-22T11:22:00+09:00",
     "public_launch_announced_on": "X",
     "public_launch_basis": "OWNER_CONFIRMED",
@@ -102,7 +102,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-11-29",
+    "public_showcase_updated_date": "2026-11-30",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "OFF",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_400_MB_EXTENDED_LENGTH_PILOT_OVER_36",
@@ -135,7 +135,14 @@
       "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
-    "current_os_facts_date": "2026-11-28"
+    "current_os_facts_date": "2026-11-30",
+    "v010_product_update": {
+      "date": "2026-11-30",
+      "scope": "Multilingual captions (Japanese, English and Korean; three dual-language pairs), longer input acceptance, measured generation acceleration, supported zero-additional-Credit revisions, mobile simplified subtitle editing, library organization, public production examples and customer account/payment reliability improvements.",
+      "standard_mp4_input_limit": "270 minutes and 400 MB; over 36 minutes pilot",
+      "performance_note": "Individual operator-run same 90-second 1080p Original Voice input: 729 to 153 seconds; automatic cut results differ. PC Studio subtitle revision and re-export: 111 seconds, 0 additional Credits. No general performance guarantee.",
+      "x_announcement_status": "NOT_INCLUDED_IN_THIS_RELEASE"
+    }
   },
   "public_launch_evidence": {
     "basis": "OWNER_CONFIRMATION",
@@ -834,7 +841,7 @@
   },
   "current_os_features": {
     "checked_date": "2026-11-28",
-    "product_version": "v0.0.4",
+    "product_version": "v0.1.0",
     "max_standard_mp4_input_duration_seconds": 16200,
     "input_size_limit_bytes": 400000000,
     "completed_output_size_limit_bytes": 5000000000,
@@ -889,7 +896,7 @@
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
     "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
-    "product_version": "v0.0.4",
+    "product_version": "v0.1.0",
     "official_html_url": "https://frameprime.app/public-canonical/",
     "official_text_url": "https://frameprime.app/public-canonical.txt"
   }
