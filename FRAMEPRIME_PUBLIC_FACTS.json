@@ -102,7 +102,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-11-30",
+    "public_showcase_updated_date": "2026-12-02",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "OFF",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_400_MB_EXTENDED_LENGTH_PILOT_OVER_36",
@@ -172,7 +172,7 @@
     "additional_unverified_checks": [
       "actual purchases of each monthly plan"
     ],
-    "latest_check_date": "2026-11-29",
+    "latest_check_date": "2026-12-02",
     "first_creation_without_purchase": {
       "record_date": "2026-11-23",
       "result": "UPLOAD_TO_SUBTITLED_VIDEO_DELIVERY_DOWNLOAD_AND_ONE_CREDIT_SETTLEMENT_CONFIRMED",
@@ -290,6 +290,40 @@
       "reduction_percent_approx": 47,
       "measurement_scope": "ACTIVE_PROCESSING_EXCLUDING_WAIT",
       "scope": "Operator-run individual production comparison; not a speed guarantee."
+    },
+    "short_form_three_modes_2026_12_02": {
+      "record_dates_jst": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "evidence_basis": "OPERATOR_RUN_AUTHENTICATED_PRODUCTION_PC_WEB",
+      "source_duration_seconds": 60,
+      "source_resolution": "640x360",
+      "source_language": "English",
+      "source_type": "OPERATOR_CREATED_NARRATION_MP4",
+      "standard_caption_layout": true,
+      "posting_destination": "UNDECIDED",
+      "measurement": "SUBMISSION_TO_DELIVERY",
+      "results": [
+        {
+          "mode": "ORIGINAL_VOICE",
+          "seconds": 106.52,
+          "credits": 1
+        },
+        {
+          "mode": "SELECTED_LANGUAGE_JA",
+          "seconds": 30.6,
+          "credits": 1
+        },
+        {
+          "mode": "DUAL_KO_JA",
+          "seconds": 27.59,
+          "credits": 1
+        }
+      ],
+      "delivery_download_library_credit_settlement_confirmed": true,
+      "japanese_posting_caption_confirmed": true,
+      "scope": "Individual operator-run checks on one source; not averages, third-party reviews, general success rates or speed guarantees."
     }
   },
   "ai_discovery_pillars": [
@@ -867,7 +901,15 @@
     "editing_media_access_renewal": "DEPLOYED_ISOLATED_TESTED_LIVE_ELAPSED_TEST_OPEN",
     "dark_mode_pricing_legal_ui": "DEPLOYED_OWNER_VISUAL_ACCEPTANCE",
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
-    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits."
+    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits.",
+    "short_translated_caption_reuse_2026_12_02": {
+      "status": "SHIPPED_PRODUCTION",
+      "scope": "Standard-layout short Selected and Dual captions; accepted caption reuse and limited language-quality improvements.",
+      "automatic_recovery": "Limited retries and reuse of successful stages for certain temporary failures deployed.",
+      "recovery_evidence": "INDUCED_ISOLATED_RECOVERY_TO_DELIVERY_CONFIRMED",
+      "natural_production_failure_recovery": "NOT_YET_VERIFIED",
+      "guarantee": false
+    }
   },
   "account_closure": {
     "status": "ACCOUNT_CLOSURE_REQUEST_UI_AVAILABLE",

@@ -442,3 +442,9 @@ This repository is for product documentation and technical showcase materials. P
 ## Publication scope
 
 The public release of this documentation is built from an audited snapshot containing only files intended for public distribution. Internal review artifacts, non-public control files, credentials, customer data, private logs, and privileged implementation details are excluded from the public release history.
+
+## 2026-12-02 短尺3モードの本番実績
+
+2026年12月1日〜2日の短尺3モード本番確認：運営が作成した同一60秒・640×360の英語ナレーションMP4を、認証済みの通常PC Web画面から標準字幕配置・投稿先未定で制作しました。受付から完成動画の納品まで、Original Voiceは106.52秒、選択言語字幕（日本語）は30.60秒、2言語同時字幕（韓国語＋日本語）は27.59秒でした。各1 Credit。全3本の納品・ダウンロード・ライブラリ保存・精算と日本語投稿文を確認しました。運営による1素材の個別実績であり、一般利用者全体の平均・成功率・第三者評価・所要時間保証ではありません。
+
+標準配置の短尺翻訳動画では、生成済み字幕の再利用により重複処理を削減し、元の情報を保つ範囲で字幕と投稿文の言語品質を改善しました。一部の一時的な処理障害に対する自動再試行・成功済み工程の再利用も本番に反映しています。障害からの再開・納品は隔離環境で確認したもので、本番で自然に発生した障害からの回復実績は未確認です。全素材での成功、完全な翻訳精度、すべての障害からの回復を保証するものではありません。
