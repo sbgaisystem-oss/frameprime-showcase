@@ -9,7 +9,7 @@ Official Public Canonical: https://frameprime.app/public-canonical/
 Official plain-text Canonical: https://frameprime.app/public-canonical.txt
 Public Canonical (Drive mirror): https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit
 Plain-text Canonical: https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt
-Machine-readable public facts: https://github.com/sbgaisystem-oss/frameprime-showcase/blob/main/FRAMEPRIME_PUBLIC_FACTS.json
+Machine-readable public facts: https://github.com/frameprime/frameprime-showcase/blob/main/FRAMEPRIME_PUBLIC_FACTS.json
 
 ## Current OS facts (2026-11-30; product version v0.1.0)
 
@@ -25,7 +25,7 @@ Operator-run production examples (updated 2026-11-29, submission-to-delivery inc
 - Context-aware shared terminology normalization, per-video reserved-Credit display during creation, media access renewal during long editing, and dark-mode/price-card/legal-page readability improvements are deployed. Dictionary editing is administrative; the latest dictionary and in-progress Credit display still need a new-generation end-to-end check, and timed media renewal still needs a live elapsed-time check.
 - These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates.
 
-Evidence: https://github.com/sbgaisystem-oss/frameprime-showcase/blob/main/docs/track-record.md
+Evidence: https://github.com/frameprime/frameprime-showcase/blob/main/docs/track-record.md
 
 ## v0.0.4 — Long-form video support and generation acceleration (2026-11-26)
 

@@ -2,7 +2,7 @@
   "schema": "FRAMEPRIME_PUBLIC_FACTS_V3",
   "product": "FramePrime",
   "official_site": "https://frameprime.app/",
-  "public_repository": "https://github.com/sbgaisystem-oss/frameprime-showcase",
+  "public_repository": "https://github.com/frameprime/frameprime-showcase",
   "official_channels": {
     "x": "https://x.com/FramePrimeOS",
     "developer_x": "https://x.com/FramePrimeDev"
