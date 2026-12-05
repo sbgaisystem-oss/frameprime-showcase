@@ -24,7 +24,7 @@ FramePrimeでは、**新しい動画を制作する料金**と、**完成した�
 
 現行の通常の修正版出力は元動画と最新の完成動画を保持し、新しい修正版が正常に納品された後に旧完成版を整理します。以前の完成版が必要な場合は出力前に保存してください。過去の修正版共存例は当時の仕様です。
 
-ライブラリは通常・買い切り・旧Founder β・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/旧Founder βが5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、旧Founder βと月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
+ライブラリは通常・買い切り・既存の旧月額契約・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/既存の旧月額契約が5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、既存の旧月額契約と月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
 
 同じ59分51秒の英日2言語字幕作品で、従来の全尺再出力約15分47秒に対し、対応する少数字幕修正で約3分46秒、別の少数字幕修正で約1分50秒（約88%短縮）の本番事例を確認しました。出力受付から納品までの個別測定です。変更内容・位置・条件は異なり、すべての修正での速度向上を保証するものではありません。対応範囲外では全尺再出力となります。
 
@@ -66,7 +66,7 @@ This means a user can refine the delivered result through the supported revision
 
 ## 購入プランと利用条件
 
-Monthly and one-time credit plans are part of the approved product contract. All amounts are tax-inclusive JPY. Current new-plan Credits do not expire; unused balances carry over even after subscription cancellation. The existing legacy Founder monthly grant expires at the next billing-period start. The following prices are the current adopted catalog with live checkout activated; availability, eligibility, successful payment and completed new-video delivery are separately verified.
+Monthly and one-time credit plans are part of the approved product contract. All amounts are tax-inclusive JPY. Current new-plan Credits do not expire; unused balances carry over even after subscription cancellation. The existing legacy monthly grant expires at the next billing-period start. The following prices are the current adopted catalog with live checkout activated; availability, eligibility, successful payment and completed new-video delivery are separately verified.
 
 ### 月額プラン（税込）
 
@@ -77,7 +77,7 @@ Monthly and one-time credit plans are part of the approved product contract. All
 | ¥9,800 | 125 | **10枠** | **50作品** | **20枠** | 約¥78.40 |
 | ¥19,800 | 260 | **10枠** | **50作品** | **20枠** | 約¥76.15 |
 
-月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。旧Founder βの既存契約は別条件です。
+月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。既存の旧月額契約は別条件です。
 
 *Effective unit price assumes all granted Credits are used. No separate per-video cash charge on top of the Credits consumed.
 
@@ -90,9 +90,9 @@ Monthly and one-time credit plans are part of the approved product contract. All
 | ¥6,000 | 60 |
 | ¥10,000 | 100 |
 
-One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month Founder subscriptions are distinct and are not silently converted.
+One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month subscriptions are distinct and are not silently converted.
 
-Current new-plan Credits have **no expiration** and unused balances **carry over**, including after subscription cancellation. The existing legacy Founder monthly grant expires at the next billing-period start. Signup bonus = 10 Credits; qualifying referral rewards = 4 Credits for each side. Eligibility and applicable campaign limits apply. Signup and checkout are enabled; the limited 2026-11-22 check confirmed the purchased Credits and both referral rewards. Individual consent and eligibility still apply. An end-to-end run that specifically consumes Credits from a new paid purchase grant for video delivery and settlement remains unverified; the separate purchase, grant and delivery evidence remains valid. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
+Current new-plan Credits have **no expiration** and unused balances **carry over**, including after subscription cancellation. The existing legacy monthly grant expires at the next billing-period start. Signup bonus = 10 Credits; qualifying referral rewards = 4 Credits for each side. Eligibility and applicable campaign limits apply. Signup and checkout are enabled; the limited 2026-11-22 check confirmed the purchased Credits and both referral rewards. Individual consent and eligibility still apply. An end-to-end run that specifically consumes Credits from a new paid purchase grant for video delivery and settlement remains unverified; the separate purchase, grant and delivery evidence remains valid. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
 
 **Availability note:** FramePrime v0.0.1 publicly launched on 2026-11-22 at 11:22 JST, as confirmed by the owner. The catalog and limited payment evidence above do not establish successful purchases of every plan or an end-to-end run that specifically consumes Credits from a new paid purchase grant for video delivery and settlement.
 

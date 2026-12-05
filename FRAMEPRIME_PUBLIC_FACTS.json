@@ -586,7 +586,7 @@
     "standalone_post_text_creation": "NOT_PUBLICLY_OFFERED_PENDING_QUALITY_REDESIGN",
     "legacy_post_history": "READABLE_AND_COPYABLE",
     "video_source_credit_not_waived": true,
-    "no_expiration_scope": "CURRENT_NEW_PLAN_CREDITS; legacy Founder monthly 20-Credit grant expires at next billing-period start.",
+    "no_expiration_scope": "CURRENT_NEW_PLAN_CREDITS; legacy monthly 20-Credit grant expires at next billing-period start.",
     "legacy_founder_monthly": {
       "credits_per_billing_period": 20,
       "expires_at": "NEXT_BILLING_PERIOD_START",
@@ -895,7 +895,7 @@
       "monthly_9800_19800": 10
     },
     "revision_retention": "The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.",
-    "library_retention": "Library limits are 30 works for standard/one-time/legacy Founder beta and active JPY 2,900/5,800 monthly plans; 50 for eligible paid-period JPY 9,800/19,800 monthly plans. Pin limits are 5 for standard/one-time/Founder beta, 10 for active JPY 2,900/5,800 plans and 20 for active JPY 9,800/19,800 plans; Character Sheet limits are 1 for standard, 5 for Founder beta and 2,900/5,800 plans, 10 for 9,800/19,800 plans. At the normal limit, the oldest eligible unpinned work is retired after successful new delivery, not on failed generation. Pinned or actively edited works are protected; large over-limit or downgrade cases may require confirmation.",
+    "library_retention": "Library limits are 30 works for standard/one-time/legacy monthly subscription and active JPY 2,900/5,800 monthly plans; 50 for eligible paid-period JPY 9,800/19,800 monthly plans. Pin limits are 5 for standard/one-time/legacy monthly subscription, 10 for active JPY 2,900/5,800 plans and 20 for active JPY 9,800/19,800 plans; Character Sheet limits are 1 for standard, 5 for legacy monthly subscription and 2,900/5,800 plans, 10 for 9,800/19,800 plans. At the normal limit, the oldest eligible unpinned work is retired after successful new delivery, not on failed generation. Pinned or actively edited works are protected; large over-limit or downgrade cases may require confirmation.",
     "shared_context_terminology": "DEPLOYED_ADMIN_EDITING_ONLY_NEW_GENERATION_E2E_OPEN",
     "generation_reserved_credit_display": "DEPLOYED_NEW_GENERATION_E2E_OPEN",
     "editing_media_access_renewal": "DEPLOYED_ISOLATED_TESTED_LIVE_ELAPSED_TEST_OPEN",

@@ -129,7 +129,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 現行の通常の修正版出力は元動画と最新の完成動画を保持し、新しい修正版が正常に納品された後に旧完成版を整理します。以前の完成版が必要な場合は出力前に保存してください。過去の修正版共存例は当時の仕様です。
 
-ライブラリは通常・買い切り・旧Founder β・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/旧Founder βが5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、旧Founder βと月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
+ライブラリは通常・買い切り・既存の旧月額契約・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/既存の旧月額契約が5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、既存の旧月額契約と月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
 
 共通用語辞書の文脈に応じた表記補正、生成中の対象動画の予約Credit表示、長時間編集時の動画アクセスURL更新、ダークモードの文字・料金カード・案内画面の改善を本番適用済みです。辞書管理は管理者向けで、辞書V2・生成中予約表示の最新版新規生成E2Eと本番の実時間経過URL更新は未確認です。
 
@@ -220,7 +220,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | ¥9,800 | 125 | **10枠** | **50作品** | **20枠** | 約¥78.40 |
 | ¥19,800 | 260 | **10枠** | **50作品** | **20枠** | 約¥76.15 |
 
-月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。旧Founder βの既存契約は別条件です。
+月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。既存の旧月額契約は別条件です。
 
 *Effective unit price assumes all granted Credits are used. No separate per-video cash charge on top of the Credits consumed.
 
@@ -233,9 +233,9 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | ¥6,000 | 60 |
 | ¥10,000 | 100 |
 
-One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month Founder subscriptions are distinct and are not silently converted.
+One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month subscriptions are distinct and are not silently converted.
 
-The old Founder monthly 20-Credit grant expires at the start of its next billing period and does not carry over; the non-expiring rule refers to the current new-plan Credits.
+The legacy monthly 20-Credit grant expires at the start of its next billing period and does not carry over; the non-expiring rule refers to the current new-plan Credits.
 
 Current new-plan Credits have **no expiration** and unused balances **carry over**, including after subscription cancellation. Signup bonus is 10 Credits; qualified referral rewards are 4 Credits each; eligibility and applicable campaign limits apply. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
 
