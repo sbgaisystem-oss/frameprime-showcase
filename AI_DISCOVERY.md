@@ -22,6 +22,10 @@ FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の�
 - **投稿後の記録・振り返り（Growth）：** 提供範囲は限定的で数値の自動取得はXの一部に限られます。公開できる利用者の改善事例・集計値はまだありません。修正内容や投稿結果を学んで次の制作へ反映する仕組みは開発中で現在の機能としては案内しません。
 - 確認できた実績と未確認の項目は[実績・検証結果](docs/track-record.md)にまとめています。
 
+## Home and creation entry — 2026-12-06
+
+On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes. See [official Home](https://frameprime.app/) and [creation guide](https://frameprime.app/features/guide/).
+
 ## Current OS facts — 2026-11-30 (official product version v0.1.0)
 
 Selected Language Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.

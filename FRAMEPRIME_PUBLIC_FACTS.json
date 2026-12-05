@@ -902,6 +902,20 @@
     "dark_mode_pricing_legal_ui": "DEPLOYED_OWNER_VISUAL_ACCEPTANCE",
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
     "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits.",
+    "home_navigation_2026_12_06": {
+      "date": "2026-12-06",
+      "status": "PUBLIC_UI_UPDATE",
+      "official_home": "https://frameprime.app/",
+      "creation_guide": "https://frameprime.app/features/guide/",
+      "summary": "On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes.",
+      "summary_ja": "2026年12月6日に公式Homeを刷新しました。「動画生成を試す」から制作を開始でき、ログイン後はHomeと動画生成などのメニューを使い分けられます。3種類の字幕モードを選ぶ入口を用意し、詳細な使い方・完成作例は公式制作ガイドに掲載しています。今回の画面更新による料金・動画受付条件・字幕モードの変更はありません。",
+      "evidence": {
+        "public_anonymous_browser": "DESKTOP_AND_MOBILE_VIEWPORTS_VERIFIED",
+        "authenticated_navigation": "ISOLATED_BROWSER_FIXTURES",
+        "actual_parallel_generation_and_delivery": "NOT_VERIFIED_IN_THIS_UPDATE"
+      },
+      "pricing_and_input_conditions_changed": false
+    },
     "short_translated_caption_reuse_2026_12_02": {
       "status": "SHIPPED_PRODUCTION",
       "scope": "Standard-layout short Selected and Dual captions; accepted caption reuse and limited language-quality improvements.",
